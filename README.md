@@ -55,7 +55,7 @@ Currently building **Tenvrix** — a technology company focused on AI-powered so
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Category | Technologies |
 |----------|--------------|
@@ -68,7 +68,7 @@ Currently building **Tenvrix** — a technology company focused on AI-powered so
 
 ---
 
-## 🏗️ Featured Projects
+## Featured Projects
 
 | Project | Description | Stack |
 |---------|-------------|-------|
